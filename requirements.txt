@@ -1,0 +1,5 @@
+pydantic==2.14.4
+PyMuPDF==2.3
+pytest==9.2.0
+python-dotenv==1.2.4
+requests==2.34.2
